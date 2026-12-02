@@ -1,0 +1,79 @@
+{
+  "OBSERVED_note": "All numbers below are computed on the held-out TEST split (n=481), never used in any training triplet -- this doubles as the Phase 18 cold-start evaluation.",
+  "models": {
+    "exp_full": {
+      "precision_at_10": 0.5014553014553015,
+      "recall_at_10": 0.5014553014553015,
+      "ndcg_at_10": 0.8716635036686584,
+      "genre_coverage": 0.7515592515592515,
+      "genre_bias_ratio": 0.841995841995842,
+      "ild": 0.16752136752136754,
+      "n_queries": 481
+    },
+    "exp_no_grl": {
+      "precision_at_10": 0.47692307692307695,
+      "recall_at_10": 0.47692307692307695,
+      "ndcg_at_10": 0.8666130605396615,
+      "genre_coverage": 0.6860706860706861,
+      "genre_bias_ratio": 0.8765072765072766,
+      "ild": 0.11171171171171171,
+      "n_queries": 481
+    },
+    "exp_no_bpr": {
+      "precision_at_10": 0.606029106029106,
+      "recall_at_10": 0.606029106029106,
+      "ndcg_at_10": 0.9305067544809794,
+      "genre_coverage": 0.7567567567567568,
+      "genre_bias_ratio": 0.8301455301455302,
+      "ild": 0.17763917763917764,
+      "n_queries": 481
+    },
+    "exp_no_recon": {
+      "precision_at_10": 0.4594594594594595,
+      "recall_at_10": 0.4594594594594595,
+      "ndcg_at_10": 0.8455711480424019,
+      "genre_coverage": 0.7089397089397089,
+      "genre_bias_ratio": 0.8592515592515593,
+      "ild": 0.13291753291753292,
+      "n_queries": 481
+    },
+    "exp_no_adv": {
+      "precision_at_10": 0.48316008316008313,
+      "recall_at_10": 0.48316008316008313,
+      "ndcg_at_10": 0.8677709966987057,
+      "genre_coverage": 0.6881496881496881,
+      "genre_bias_ratio": 0.8642411642411644,
+      "ild": 0.12358512358512358,
+      "n_queries": 481
+    },
+    "exp_full_v2": {
+      "precision_at_10": 0.3644490644490645,
+      "recall_at_10": 0.3644490644490645,
+      "ndcg_at_10": 0.7523965883294644,
+      "genre_coverage": 0.8866943866943867,
+      "genre_bias_ratio": 0.7430353430353431,
+      "ild": 0.25705705705705706,
+      "n_queries": 481
+    }
+  },
+  "baselines": {
+    "raw_feature_cosine": {
+      "precision_at_10": 0.7875259875259876,
+      "recall_at_10": 0.7875259875259876,
+      "ndcg_at_10": 0.9602349774498403,
+      "genre_coverage": 0.7817047817047817,
+      "genre_bias_ratio": 0.8303534303534305,
+      "ild": 0.19117579117579117,
+      "n_queries": 481
+    },
+    "genre_only": {
+      "precision_at_10": 0.030977130977130982,
+      "recall_at_10": 0.030977130977130982,
+      "ndcg_at_10": 0.11615502465459368,
+      "genre_coverage": 0.5,
+      "genre_bias_ratio": 1.0,
+      "ild": 0.0,
+      "n_queries": 481
+    }
+  }
+}

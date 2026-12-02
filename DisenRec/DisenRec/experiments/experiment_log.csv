@@ -1,0 +1,7 @@
+experiment,use_grl,lambda_adv,lambda_bpr,lambda_recon,best_epoch,best_val_total,rerun
+exp_full,True,1.0,1.0,1.0,3,1.1400151178240776,False
+exp_no_grl,False,1.0,1.0,1.0,14,0.5958449691534042,False
+exp_no_bpr,True,1.0,0.0,1.0,3,0.4015412079170346,True
+exp_no_recon,True,1.0,1.0,0.0,1,0.9146433845162392,True
+exp_no_adv,True,0.0,1.0,1.0,7,0.43277009576559067,True
+exp_full_v2,True,1.0,1.0,1.0,26,0.7297386005520821,False

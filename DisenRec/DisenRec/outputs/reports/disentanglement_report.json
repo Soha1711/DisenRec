@@ -1,0 +1,42 @@
+{
+  "EXPECTED": "Higher effective GRL pressure should lower genre-probe accuracy on z_mood, trading it for reduced genre bias (see evaluation_report.md).",
+  "per_experiment": {
+    "exp_full": {
+      "OBSERVED_genre_probe_accuracy_on_z_mood": 0.9085239085239085,
+      "grl_lambda": 1.0,
+      "use_grl": true,
+      "n_test_tracks": 481
+    },
+    "exp_no_grl": {
+      "OBSERVED_genre_probe_accuracy_on_z_mood": 0.9168399168399168,
+      "grl_lambda": null,
+      "use_grl": false,
+      "n_test_tracks": 481
+    },
+    "exp_no_bpr": {
+      "OBSERVED_genre_probe_accuracy_on_z_mood": 0.893970893970894,
+      "grl_lambda": 1.0,
+      "use_grl": true,
+      "n_test_tracks": 481
+    },
+    "exp_no_recon": {
+      "OBSERVED_genre_probe_accuracy_on_z_mood": 0.9064449064449065,
+      "grl_lambda": 1.0,
+      "use_grl": true,
+      "n_test_tracks": 481
+    },
+    "exp_no_adv": {
+      "OBSERVED_genre_probe_accuracy_on_z_mood": 0.9168399168399168,
+      "grl_lambda": 1.0,
+      "use_grl": true,
+      "n_test_tracks": 481
+    },
+    "exp_full_v2": {
+      "OBSERVED_genre_probe_accuracy_on_z_mood": 0.9043659043659044,
+      "grl_lambda": 4.0,
+      "use_grl": true,
+      "n_test_tracks": 481
+    }
+  },
+  "majority_class_baseline_accuracy": 0.8108108108108109
+}

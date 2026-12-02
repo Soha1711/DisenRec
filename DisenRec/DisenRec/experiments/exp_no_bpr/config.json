@@ -1,0 +1,17 @@
+{
+  "use_grl": true,
+  "max_epochs": 60,
+  "patience": 8,
+  "lr": 0.001,
+  "batch_size": 64,
+  "grl_lambda": 1.0,
+  "seed": 42,
+  "lambda_adv": 1.0,
+  "lambda_bpr": 0.0,
+  "lambda_recon": 1.0,
+  "best_epoch": 3,
+  "best_val_total": 0.4015412079170346,
+  "n_train_tracks": 3841,
+  "n_val_tracks": 480,
+  "n_test_tracks": 481
+}

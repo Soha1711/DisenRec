@@ -1,0 +1,10 @@
+{
+  "use_grl": true,
+  "grl_lambda": 4.0,
+  "seed": 42,
+  "best_epoch": 26,
+  "best_stop_metric": 0.7297386005520821,
+  "n_train_tracks": 3841,
+  "n_val_tracks": 480,
+  "n_test_tracks": 481
+}

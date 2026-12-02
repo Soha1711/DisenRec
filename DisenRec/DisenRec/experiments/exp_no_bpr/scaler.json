@@ -1,0 +1,32 @@
+{
+  "mean": {
+    "acousticness": 0.4838510326009112,
+    "danceability": 0.43648678463314244,
+    "energy": 0.6285123969832596,
+    "instrumentalness": 0.6011312221746941,
+    "liveness": 0.18958698104777402,
+    "speechiness": 0.1055680965117157,
+    "tempo": 126.86982166102577,
+    "valence": 0.4595579232319448
+  },
+  "std": {
+    "acousticness": 0.36836658219387275,
+    "danceability": 0.1838091758762021,
+    "energy": 0.2436420981459921,
+    "instrumentalness": 0.37770367120949727,
+    "liveness": 0.15123565043202128,
+    "speechiness": 0.14846363934002982,
+    "tempo": 33.845233391840196,
+    "valence": 0.26782114782894
+  },
+  "feature_order": [
+    "acousticness",
+    "danceability",
+    "energy",
+    "instrumentalness",
+    "liveness",
+    "speechiness",
+    "tempo",
+    "valence"
+  ]
+}
